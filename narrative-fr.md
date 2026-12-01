@@ -1,6 +1,6 @@
-# Christian Constant — Narratif de coaching (FR) · v2.1
+# Christian Constant — Narratif de coaching (FR) · v2.2
 
-*Document vivant. Il est deux choses à la fois : les mots du site, et la matière à partir de laquelle l'assistant répond en français. Tout ce qui s'y trouve doit être vrai, dans la voix de Christian, et pouvoir être dit tel quel de l'autre côté d'une table. Vouvoiement. v2.1, 1er déc. 2026 — relecture de Christian intégrée : « chemistry » devient « séance exploratoire » ; « coaching » laisse souvent place à « accompagnement », y compris dans le titre « Pourquoi j'accompagne des leaders » et la baseline du site ; « mentorat » devient « mentoring » ; Series A / Series F à l'anglaise ; « Le deal » resserré ; « Pour qui est-ce ? » en deux typologies avec une porte ouverte à celles et ceux qui ne s'y reconnaissent pas ; le sentiment d'illégitimité remplace la question sur le mérite. Avant : v2.0, 30 nov. 2026 — report de la grande refonte EN ; v1.3, 19 oct. 2026 — relecture de Christian ; v1.2 — deux groupes à deux moments ; v1.1 — nouveau sous-titre.*
+*Document vivant. Il est deux choses à la fois : les mots du site, et la matière à partir de laquelle l'assistant répond en français. Tout ce qui s'y trouve doit être vrai, dans la voix de Christian, et pouvoir être dit tel quel de l'autre côté d'une table. Vouvoiement. v2.2, 1er déc. 2026 — « co-dirigé » devient « l'un des dirigeants » (Christian était l'un des dix dirigeants les plus seniors, pas l'un des deux ou trois au sommet). Avant : v2.1, 1er déc. 2026 — relecture de Christian intégrée : « chemistry » devient « séance exploratoire » ; « coaching » laisse souvent place à « accompagnement », y compris dans le titre « Pourquoi j'accompagne des leaders » et la baseline du site ; « mentorat » devient « mentoring » ; Series A / Series F à l'anglaise ; « Le deal » resserré ; « Pour qui est-ce ? » en deux typologies avec une porte ouverte à celles et ceux qui ne s'y reconnaissent pas ; le sentiment d'illégitimité remplace la question sur le mérite. Avant : v2.0, 30 nov. 2026 — report de la grande refonte EN ; v1.3, 19 oct. 2026 — relecture de Christian ; v1.2 — deux groupes à deux moments ; v1.1 — nouveau sous-titre.*
 
 ---
 
@@ -12,7 +12,7 @@ C'est ici que ça commence
 
 Parvenir au top est rarement le bout du chemin. De nouveaux challenges, de nouvelles frontières, de nouvelles technologies. Beaucoup de volonté. Et parfois un sentiment de solitude.
 
-Je vous comprends. J'ai co-dirigé une start-up de la Silicon Valley de Series A jusqu'au statut de licorne. J'ai côtoyé des leaders exceptionnels : des CEO de grands groupes, des chefs de gouvernement, des millionnaires de la tech, des investisseurs, des sportifs professionnels et des professionnels des médias.
+Je vous comprends. J'ai été l'un des dirigeants d'une start-up de la Silicon Valley passée de Series A au statut de licorne. J'ai côtoyé des leaders exceptionnels : des CEO de grands groupes, des chefs de gouvernement, des millionnaires de la tech, des investisseurs, des sportifs professionnels et des professionnels des médias.
 
 Mon accompagnement consiste à recréer le calme au cœur de la tempête. Alors plus rien ne pourra vous arrêter.
 
@@ -20,7 +20,7 @@ Mon accompagnement consiste à recréer le calme au cœur de la tempête. Alors 
 
 Pendant vingt-cinq ans, j'ai occupé des postes de direction dans plusieurs secteurs.
 
-Ce qui compte le plus : j'ai codirigé une start-up de la Silicon Valley, de Series A à 150 millions de dollars jusqu'à Series F à 2,6 milliards, avec SoftBank et Insight Partners au capital. J'ai construit son business européen, puis dirigé son activité mondiale B2C. Avant et après, j'ai géré des P&L et des produits dans de grandes entreprises européennes, plus récemment une entreprise B2C en Suisse.
+Ce qui compte le plus : j'ai été l'un des dirigeants d'une start-up de la Silicon Valley, de Series A à 150 millions de dollars jusqu'à Series F à 2,6 milliards, avec SoftBank et Insight Partners au capital. J'ai construit son business européen, puis dirigé son activité mondiale B2C. Avant et après, j'ai géré des P&L et des produits dans de grandes entreprises européennes, plus récemment une entreprise B2C en Suisse.
 
 Ma carrière m'a permis d'interagir avec des chefs de gouvernement, des millionnaires de la tech, des investisseurs, des sportifs professionnels et des professionnels des médias — et avec des centaines de personnes simplement passionnantes et incroyablement talentueuses. J'en ai tiré une compréhension considérable de la façon dont les êtres humains pensent et agissent : ce qui fonctionne, ce qui ne fonctionne pas, et pourquoi.
 
@@ -112,7 +112,7 @@ Il est en cours de certification. Christian suit la formation du Co-Active Train
 Le cœur du travail est individuel. Du travail d'équipe occasionnellement, quand il découle d'un accompagnement existant.
 
 **Pourquoi travailler avec Christian ?**
-Parce qu'il allie sa maîtrise du coaching à une expérience de dirigeant de plus de 25 ans. Il a codirigé une start-up de la Silicon Valley de Series A à 150 millions de dollars jusqu'au statut de licorne (Series F à 2,6 milliards de dollars, avec SoftBank et Insight Partners au capital). Il a interagi avec des chefs de gouvernement, des investisseurs, des millionnaires de la tech, des sportifs professionnels et des fondateurs.
+Parce qu'il allie sa maîtrise du coaching à une expérience de dirigeant de plus de 25 ans. Il a été l'un des dirigeants d'une start-up de la Silicon Valley, de Series A à 150 millions de dollars jusqu'au statut de licorne (Series F à 2,6 milliards de dollars, avec SoftBank et Insight Partners au capital). Il a interagi avec des chefs de gouvernement, des investisseurs, des millionnaires de la tech, des sportifs professionnels et des fondateurs.
 
 **Pour qui est-ce ?**
 Deux typologies reviennent fréquemment.
@@ -174,7 +174,7 @@ Christian est convaincu que chaque dirigeant porte beaucoup de potentiel inexplo
 
 - En-tête : **Christian Constant** · Accompagnement sur-mesure de dirigeants · choix de langue EN / DE / FR
 - Accroche (dans l'image sur mobile, à côté sur ordinateur) : *C'est ici que ça commence*
-- Sous-titre : *Parvenir au top est rarement le bout du chemin. De nouveaux challenges, de nouvelles frontières, de nouvelles technologies. Beaucoup de volonté. Et parfois un sentiment de solitude. Je vous comprends. J'ai co-dirigé une start-up de la Silicon Valley de Series A jusqu'au statut de licorne. J'ai côtoyé des leaders exceptionnels : des CEO de grands groupes, des chefs de gouvernement, des millionnaires de la tech, des investisseurs, des sportifs professionnels et des professionnels des médias. Mon accompagnement consiste à recréer le calme au cœur de la tempête. Alors plus rien ne pourra vous arrêter.*
+- Sous-titre : *Parvenir au top est rarement le bout du chemin. De nouveaux challenges, de nouvelles frontières, de nouvelles technologies. Beaucoup de volonté. Et parfois un sentiment de solitude. Je vous comprends. J'ai été l'un des dirigeants d'une start-up de la Silicon Valley passée de Series A au statut de licorne. J'ai côtoyé des leaders exceptionnels : des CEO de grands groupes, des chefs de gouvernement, des millionnaires de la tech, des investisseurs, des sportifs professionnels et des professionnels des médias. Mon accompagnement consiste à recréer le calme au cœur de la tempête. Alors plus rien ne pourra vous arrêter.*
 - Bouton sous l'image et de nouveau sous la conversation : *Réserver 30 minutes* (mène à la page de réservation)
 - Premier message de l'assistant : *Je suis l'assistant de Christian — pas Christian. Demandez-moi comment il travaille, avec qui, et ce qui se passe ensuite. La vraie conversation a lieu avec lui.*
 - Questions suggérées : *Quels types de coaching Christian propose-t-il ?* · *Pourquoi travailler avec Christian ?* · *Avec qui travaille-t-il ?* · *Combien ça coûte ?* · *Par où commencer ?*

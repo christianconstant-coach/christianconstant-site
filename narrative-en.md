@@ -1,6 +1,6 @@
-# Christian Constant — Coaching Narrative (EN) · v2.0
+# Christian Constant — Coaching Narrative (EN) · v2.1
 
-*This is a living document. It is two things at once: the words on the website, and the knowledge the website's assistant answers from. Everything in it should be true, in Christian's voice, and something he'd say across a table. v2.0, 30 Nov 2026 — significant re-write from Christian's sharpened profile, then his own review folded in: new three-part sub-headline (new horizons, "I understand how you feel", the people he has served and learned from); credibility rests on the Silicon Valley arc (Series A at $150M to Series F at $2.6BN, SoftBank and Insight Partners) rather than the corporate CV; the mentoring-to-coaching range is now the spine of the proposition; "Why I coach" drops the two observations and closes on insight into how people think and act; "The promise" works on hidden commitments; the second step is now a 60–90 minute chemistry conversation rather than a 90-minute coaching conversation; four languages, Europe and the US; the 30-minute introduction call is the front door; ICF certification in progress stated as a positive claim. Previous: v1.3, 19 Oct 2026 — Christian's review of v1.2. v1.2, 19 Oct 2026 — two groups at two moments. v1.1 — sub-headline aimed at leaders already at the top. v1.0 — sub-headline in the first person.*
+*This is a living document. It is two things at once: the words on the website, and the knowledge the website's assistant answers from. Everything in it should be true, in Christian's voice, and something he'd say across a table. v2.1, 1 Dec 2026 — "helped lead" replaces "co-led": Christian was one of the company's ten most senior leaders, which "co-led" overstates as one of two or three at the top. Previous: v2.0, 30 Nov 2026 — significant re-write from Christian's sharpened profile, then his own review folded in: new three-part sub-headline (new horizons, "I understand how you feel", the people he has served and learned from); credibility rests on the Silicon Valley arc (Series A at $150M to Series F at $2.6BN, SoftBank and Insight Partners) rather than the corporate CV; the mentoring-to-coaching range is now the spine of the proposition; "Why I coach" drops the two observations and closes on insight into how people think and act; "The promise" works on hidden commitments; the second step is now a 60–90 minute chemistry conversation rather than a 90-minute coaching conversation; four languages, Europe and the US; the 30-minute introduction call is the front door; ICF certification in progress stated as a positive claim. Previous: v1.3, 19 Oct 2026 — Christian's review of v1.2. v1.2, 19 Oct 2026 — two groups at two moments. v1.1 — sub-headline aimed at leaders already at the top. v1.0 — sub-headline in the first person.*
 
 ---
 
@@ -12,7 +12,7 @@ You have come to the right place
 
 Arriving at the top is not the end of the journey. New challenges, new horizons, new technologies. A lot of excitement. And sometimes a sense of loneliness.
 
-I understand how you feel. I co-led a Silicon Valley start-up from Series A to unicorn status. I have served and learned from great leaders, CEOs of large corporations, heads of government, tech millionaires, investors, professional athletes and media professionals.
+I understand how you feel. I helped lead a Silicon Valley start-up from Series A to unicorn status. I have served and learned from great leaders, CEOs of large corporations, heads of government, tech millionaires, investors, professional athletes and media professionals.
 
 My work is making it quiet enough to think clearly. Then nothing can stop you.
 
@@ -20,7 +20,7 @@ My work is making it quiet enough to think clearly. Then nothing can stop you.
 
 For twenty-five years I was in leadership positions in various industries.
 
-The part that matters most: I co-led a Silicon Valley start-up from a $150M Series A to a $2.6BN Series F, with SoftBank and Insight Partners on the cap table. I built its European operations, then ran its global direct-to-consumer business. Either side of that I carried P&Ls and product in large European companies, most recently a consumer business in Switzerland.
+The part that matters most: I helped lead a Silicon Valley start-up from a $150M Series A to a $2.6BN Series F, with SoftBank and Insight Partners on the cap table. I built its European operations, then ran its global direct-to-consumer business. Either side of that I carried P&Ls and product in large European companies, most recently a consumer business in Switzerland.
 
 My career put me in rooms with heads of government, tech millionaires, investors, professional athletes and media professionals — and with hundreds of people who were simply inspiring and incredibly talented. I have drawn from this career a vast amount of insight into how humans think and act — what works, what doesn't, and why.
 
@@ -112,7 +112,7 @@ He is in the process of certifying. Christian trains with the Co-Active Training
 The core work is one-to-one. Team work occasionally, by invitation, when it grows out of an existing engagement.
 
 **Why work with Christian?**
-Because he has sat in that chair. He co-led a Silicon Valley start-up from a $150M Series A to a $2.6BN Series F, with SoftBank and Insight Partners on the cap table, and has spent twenty-five years in rooms with heads of government, investors, athletes and founders. He brings two things at once: a mentor who has done it, and a coach who helps you think clearly and decide. Few clients, tailor-made, and he never tells you what you want to hear.
+Because he has sat in that chair. He helped lead a Silicon Valley start-up from a $150M Series A to a $2.6BN Series F, with SoftBank and Insight Partners on the cap table, and has spent twenty-five years in rooms with heads of government, investors, athletes and founders. He brings two things at once: a mentor who has done it, and a coach who helps you think clearly and decide. Few clients, tailor-made, and he never tells you what you want to hear.
 
 **Who is this for?**
 Two moments, mostly. People who have reached the top and find it opens a whole new and challenging horizon: bigger problems, a fuller and louder room, and sometimes loneliness in the middle of it. And people climbing fast, who need ground under their feet more than they need more speed. Good moments to start: the first months in a new role, a ceiling you can't explain, or a success that somehow doesn't feel like one.
