@@ -1,6 +1,6 @@
-# Christian Constant — Narratif de coaching (FR) · v1.3
+# Christian Constant — Narratif de coaching (FR) · v2.1
 
-*Document vivant. Il est deux choses à la fois : les mots du site, et la matière à partir de laquelle l'assistant répond en français. Tout ce qui s'y trouve doit être vrai, dans la voix de Christian, et pouvoir être dit tel quel de l'autre côté d'une table. Vouvoiement. v1.3, 19 oct. 2026 — relecture de Christian intégrée : « Les dirigeants confirmés » / « Les talents en pleine ascension », les réunions qui se remplissent, « un espace hermétique », « plafond de verre », « prise de poste », FAQ « Est-il normal de ressentir cela quand on réussit professionnellement ? » renommée et retravaillée. v1.2, 19 oct. 2026 — report de la refonte EN : « Avec qui je travaille » décrit désormais deux groupes à deux moments ; « Pourquoi je coache » intègre la pièce plus pleine et plus bruyante ; « Le but » commence par le calme ; nouvelles FAQ « Pour qui est-ce ? » et « Est-il normal de ressentir cela au sommet ? » ; « Pourquoi travailler avec Christian ? » retravaillée ; FAQ sur l'emploi à côté supprimée ; formulation des honoraires ajustée. v1.1, 19 oct. 2026 — nouveau sous-titre (la réussite au goût étrange, la solitude, le sentiment de ne pas la mériter, faire ses preuves en travaillant toujours plus ; « Je connais ce sentiment, et j'ai trouvé des réponses ») ; v1.0, 6 oct. 2026 — relecture de Christian : nouvelle accroche « C'est ici que ça commence » (remplace « Vous avez frappé à la bonne porte »), « la vie dont on veut profiter », section « Le but » retravaillée (ralentir pour reprendre son envol, narratif bloquant, syndrome de l'imposteur), « un succès qui rend seul », FAQ « Pourquoi travailler avec Christian ? » adoucie ; v0.9, 19 sept. 2026 — sous-titre à la première personne (« Je connais cela … c'est tout l'objet de mon coaching ») ; accroche d'en-tête « Coaching sur-mesure de dirigeants » ; v0.8, 18 sept. 2026 — FAQ sur les références/témoignages ; v0.7, 18 sept. 2026 — nouvelle accroche « Vous avez frappé à la bonne porte » (remplace « Vous êtes au bon endroit »), sous-titre commençant par « Un budget à atteindre » au lieu de « Un P&L à piloter » ; v0.6, 16 septembre 2026 — relecture de Christian (v0.5) intégrée : sous-titre retravaillé, accompagnement « trois à six mois », mention de la transcription retirée, cinq questions suggérées, « Par où commencer ? ». Accroche « Vous êtes au bon endroit » ; FAQ sur la recommandation/invitation.*
+*Document vivant. Il est deux choses à la fois : les mots du site, et la matière à partir de laquelle l'assistant répond en français. Tout ce qui s'y trouve doit être vrai, dans la voix de Christian, et pouvoir être dit tel quel de l'autre côté d'une table. Vouvoiement. v2.1, 1er déc. 2026 — relecture de Christian intégrée : « chemistry » devient « séance exploratoire » ; « coaching » laisse souvent place à « accompagnement », y compris dans le titre « Pourquoi j'accompagne des leaders » et la baseline du site ; « mentorat » devient « mentoring » ; Series A / Series F à l'anglaise ; « Le deal » resserré ; « Pour qui est-ce ? » en deux typologies avec une porte ouverte à celles et ceux qui ne s'y reconnaissent pas ; le sentiment d'illégitimité remplace la question sur le mérite. Avant : v2.0, 30 nov. 2026 — report de la grande refonte EN ; v1.3, 19 oct. 2026 — relecture de Christian ; v1.2 — deux groupes à deux moments ; v1.1 — nouveau sous-titre.*
 
 ---
 
@@ -10,61 +10,65 @@ C'est ici que ça commence
 
 ## Sous-titre
 
-Vous avez réussi — ou vous êtes en passe d'y arriver. Et pourtant, la réussite a un goût étrange : un mélange de solitude et, certains jours, le sentiment de ne pas la mériter. Alors vous cherchez à faire vos preuves, encore, en travaillant toujours plus. Je connais ce sentiment, et j'ai trouvé des réponses. Mon coaching vous aide à retrouver de la clarté et à devenir une version plus sereine de vous-même. Alors plus rien ne vous arrêtera.
+Parvenir au top est rarement le bout du chemin. De nouveaux challenges, de nouvelles frontières, de nouvelles technologies. Beaucoup de volonté. Et parfois un sentiment de solitude.
 
-## Pourquoi je coache
+Je vous comprends. J'ai co-dirigé une start-up de la Silicon Valley de Series A jusqu'au statut de licorne. J'ai côtoyé des leaders exceptionnels : des CEO de grands groupes, des chefs de gouvernement, des millionnaires de la tech, des investisseurs, des sportifs professionnels et des professionnels des médias.
 
-Pendant vingt-six ans, j'ai été celui qui, dans la pièce, devait décider. J'ai construit et dirigé des entreprises sur deux continents : les produits TV chez Vodafone (plus d'un milliard d'euros de chiffre d'affaires), la division européenne puis l'activité globale B2C d'une start-up de la Silicon Valley, passée de 150 millions à 2,6 milliards de dollars de valorisation durant mon mandat de dirigeant, et plus récemment une grande activité médias en Suisse, avec cinquante personnes et plusieurs centaines de milliers d'abonnés.
+Mon accompagnement consiste à recréer le calme au cœur de la tempête. Alors plus rien ne pourra vous arrêter.
 
-En chemin, j'ai remarqué deux choses.
+## Pourquoi j'accompagne des leaders
 
-D'abord : les défis les plus durs que j'ai rencontrés n'ont jamais vraiment été des questions de stratégie, d'argent ou de technologie. Il s'agissait d'une personne — souvent moi — limitée par un narratif sur ce qui était (im)possible. Souvent victime de facteurs ou de personnes hors de son contrôle. Les moments qui ont tout changé étaient des conversations. Avec le bon interlocuteur, au bon moment.
+Pendant vingt-cinq ans, j'ai occupé des postes de direction dans plusieurs secteurs.
 
-Ensuite : plus on monte, plus les réunions se remplissent — et plus on s'y retrouve seul. Plus de monde, plus d'avis, plus de choses qui reposent sur vous, et de moins en moins d'endroits où réfléchir à voix haute sans que cela ne coûte quelque chose. Je coache parce que je sais être cet interlocuteur particulier pour un nombre restreint de clients qui aspirent à l'ultra-performance, dans quelque domaine que ce soit, tout en restant farouchement fidèles à eux-mêmes.
+Ce qui compte le plus : j'ai codirigé une start-up de la Silicon Valley, de Series A à 150 millions de dollars jusqu'à Series F à 2,6 milliards, avec SoftBank et Insight Partners au capital. J'ai construit son business européen, puis dirigé son activité mondiale B2C. Avant et après, j'ai géré des P&L et des produits dans de grandes entreprises européennes, plus récemment une entreprise B2C en Suisse.
+
+Ma carrière m'a permis d'interagir avec des chefs de gouvernement, des millionnaires de la tech, des investisseurs, des sportifs professionnels et des professionnels des médias — et avec des centaines de personnes simplement passionnantes et incroyablement talentueuses. J'en ai tiré une compréhension considérable de la façon dont les êtres humains pensent et agissent : ce qui fonctionne, ce qui ne fonctionne pas, et pourquoi.
+
+## Comment je travaille
+
+Le coaching et le mentoring sont deux métiers différents, et la plupart des professionnels en choisissent un. Je maîtrise toute l'étendue du spectre, et je choisis délibérément où me situer selon la dynamique de la séance, dans l'intérêt total de mes clients.
+
+**À une extrémité, le coaching pur** — la discipline dans laquelle je me forme et me certifie formellement. Je ne conseille pas et je garde mes anecdotes pour moi. Vous êtes au centre de la conversation, je vous pose les questions que personne d'autre n'ose poser, et vous avez l'espace pour y répondre franchement. Cela libère le fond de la pensée, et c'est là que se joue l'essentiel du travail.
+
+**À l'autre extrémité, le mentor.** J'ai géré des P&L, fait grandir et réduire des équipes, lancé des produits, accompagné des levées de fonds et mené une entreprise de Series A au statut de licorne. Je sais ce qu'attend un conseil d'administration, ce que coûte un mauvais recrutement, et pourquoi un plan de go-to-market échoue réellement. Si vous avez besoin de quelqu'un qui vous comprend, je peux endosser ce rôle — mais seulement quand cela vous sert, et jamais en remplacement de votre propre réflexion.
+
+**Entre les deux se trouve tout le reste de ce que j'ai appris** : les outils du coaching, le travail sur les valeurs et sur les récits qui gouvernent les gens, et vingt-cinq ans de lecture des organisations et de celles et ceux qui les dirigent. Je choisis la méthode et les outils que je pense être les plus adaptés à nos objectifs d'accompagnement.
+
+La plupart des coaches se situent à une extrémité de ce spectre. Ma spécificité est de maîtriser les deux — et de savoir de laquelle vous avez besoin avant même que vous ayez à le demander.
 
 ## Avec qui je travaille
 
 Deux types de personnes, principalement.
 
-**Les dirigeants confirmés.** CEOs, directeurs généraux, fondateurs, dirigeants en charge d'un P&L, d'un marché ou de quelques centaines de personnes — qui ont obtenu ce qu'ils visaient et découvrent que cela pouvait avoir, certains jours, un goût amer. Les problèmes ont changé de nature ; ce sont toujours des problèmes. Parfois s'installe une question discrète : l'ai-je vraiment mérité ? Ce coaching convient aux premiers mois suivant une prise de poste, tout comme il convient des années plus tard, quand le rôle n'a plus rien de neuf et que la solitude s'est installée.
+**Les dirigeants confirmés.** CEOs, directeurs généraux, fondateurs, dirigeants en charge d'un P&L, d'un marché ou de grandes équipes — qui ont obtenu ce qu'ils visaient et découvrent qu'une nouvelle montagne se dresse devant eux. Les défis ont changé de nature ; ce sont toujours des défis. Cet accompagnement convient aux premiers mois suivant une prise de poste, tout comme il convient des années plus tard, quand une certaine lassitude a pu s'installer.
 
-**Les talents en pleine ascension.** Rapides, soumis à une pression qui augmente chaque trimestre, et qui commencent à sentir la vitesse. Ils n'ont pas besoin de plus d'élan. Ils ont besoin d'un sol sous leurs pieds. Le bon moment pour un coaching : un plafond de verre qu'ils ne s'expliquent pas, ou la prise d'un poste qui peut donner le vertige.
+**Les talents en pleine ascension.** Rapides, soumis à une pression qui augmente chaque trimestre, et qui commencent à sentir la vitesse. L'énergie est là, mais on peut commencer à perdre pied. Le bon moment pour un accompagnement : un plafond de verre qu'on ne s'explique pas, ou la prise d'un poste qui peut donner le vertige.
 
-Je travaille en anglais, en allemand et en français, avec des personnes partout dans le monde — depuis Zurich et en ligne.
+Je coache en français, en anglais, en allemand et en luxembourgeois, partout en Europe et aux États-Unis, en ligne et en personne.
 
-Je prends un nombre limité de clients à la fois. Pas comme argument marketing — parce que ce travail est profondément humain et sur-mesure.
+Je prends un nombre limité de clients à la fois, parce que ce travail est profondément humain et sur-mesure.
 
 ## Le but
 
-Vous aurez un espace hermétique où tout peut être dit, et où il fait assez calme pour vous entendre penser. Je vous aiderai à ralentir pour mieux prendre (ou reprendre) votre envol. Vous cesserez de fonctionner sur un narratif bloquant sur vous-même, souvent dépassé — y compris celui qui dit que vous êtes arrivé là par chance. Vous vous débarrasserez d'un éventuel syndrome de l'imposteur. Et vous le ferez plus vite et avec plus d'audace que seul — parce que le coach en face de vous a dirigé comme vous, présenté devant des conseils d'administration, embauché et licencié des collaborateurs et collaboratrices, et sait aussi que le vrai problème, quand il s'agit d'ultra-performance, est souvent ailleurs.
+Vous aurez un espace hermétique où tout peut être dit, et où il fait assez calme pour vous entendre penser. Vous identifierez les engagements cachés qui vous empêchent de mener certains changements. Vous prendrez les décisions sur lesquelles vous butez depuis longtemps.
 
-Je n'ai pas de processus standard. Je fais du sur-mesure. Je vous promets toute mon attention, ma franchise et mon expérience — et de ne jamais vous dire uniquement ce que vous voulez entendre.
-
-## Comment je travaille
-
-Deux registres, à dessein.
-
-**Le mentor.** J'ai géré des P&L, fait grandir des équipes, lancé des produits, et vécu la croissance d'une start-up de la série A jusqu'au statut de licorne. Je sais ce qu'un board attend, ce que coûte un mauvais recrutement, et pourquoi un plan de go-to-market échoue in fine. Je suis en mesure d'aider parce que je comprends profondément ce que vous vivez.
-
-**Le coach.** Ce n'est pas le mentor qui libère pleinement le potentiel des individus. Ce qui libère les gens, c'est d'être vu clairement, de s'entendre poser la question que personne n'ose poser, et d'avoir l'espace pour y répondre honnêtement. C'est une autre forme de présence.
-
-La plupart des coaches choisissent une extrémité de ce spectre. Je crois qu'il y a un bénéfice à maîtriser les deux, afin de savoir quel registre manier dans quelles circonstances.
+Je n'ai pas de méthode standard. Je choisis mes outils avec soin, selon les objectifs de l'accompagnement. Je vous promets toute mon attention avant, pendant et après nos séances, ma franchise et mon expérience — et de ne jamais vous dire uniquement ce que vous voulez entendre.
 
 ## Le deal
 
-Il n'y a ni offre standard ni grille tarifaire.
+Toute offre d'accompagnement est individuelle et sur-mesure.
 
-Cela commence par une conversation — une vraie. Une conversation de coaching puissante de 90 minutes, sans frais, sans pitch de vente. Ni « faire connaissance », ni « prendre un café ensemble ». Une conversation de coaching sur ce que vous affrontez réellement. À l'issue, nous décidons tous les deux de la suite : vous saurez si je peux vous aider, et moi aussi.
+Cela commence par trente minutes en visio-conférence pour une première prise de contact. De quoi se faire une idée l'un de l'autre et vous permettre d'articuler les thèmes d'un accompagnement possible. Vous pouvez réserver un créneau directement en ligne.
+
+Si la première prise de contact a été fructueuse, l'étape suivante est une séance exploratoire : 60 à 90 minutes, sans frais. Une séance intense pour définir les thèmes et les objectifs que l'accompagnement devra couvrir. À l'issue, vous saurez si je peux vous aider, et moi aussi.
 
 Si nous voulons tous les deux continuer, je vous fais une proposition pour l'ensemble de l'accompagnement — généralement trois à six mois — et nous convenons d'un honoraire.
 
-Je ne fais généralement pas de publicité. Toutes les personnes avec qui je travaille sont venues sur recommandation. Si vous lisez ceci, c'est probablement votre cas.
+Toutes les personnes avec qui je travaille sont venues sur recommandation. Si vous lisez ceci, c'est probablement votre cas.
 
 ## Parcours, en bref
 
-Enfance au Luxembourg, formé à Paris (Lycée Louis-le-Grand, HEC Paris), installé à Zurich depuis 2018. Consultant en stratégie chez Booz Allen ; responsabilités produit et business chez SES et Vodafone Allemagne ; membre de la première équipe dirigeante qui a mené Plume Design, basée dans la Silicon Valley, de la série A au statut de licorne (valorisation de 2,6 milliards de dollars) ; jusqu'à récemment à la tête d'une grande activité grand public à Zurich. Certificat en finance et comptabilité de la Harvard Business School (2025). Allemand, français et luxembourgeois langues maternelles ; anglais courant ; italien passable.
-
-Aujourd'hui, ma pratique de coaching est ce que je fais — pleinement, pas en parallèle.
+Grandi au Luxembourg, formé à Paris (Lycée Louis-le-Grand, HEC Paris), installé à Zurich depuis 2018. Consultant en stratégie chez Booz Allen, puis responsabilités produit et business chez SES et Vodafone Allemagne. Membre de l'équipe dirigeante qui a mené Plume Design, née dans la Silicon Valley, de Series A à Series F à 2,6 milliards de dollars ; en dernier lieu à la tête d'une grande activité grand public à Zurich. Certificat en finance et comptabilité de la Harvard Business School (2025). Allemand, français et luxembourgeois langues maternelles ; anglais courant ; italien passable.
 
 J'ai une épouse formidable, trois fils adolescents et jeunes adultes, et un chien très patient (un Rhodesian Ridgeback).
 
@@ -72,7 +76,7 @@ Formation au coaching : Co-Active Training Institute (accrédité ICF), dès sep
 
 ## La prochaine étape
 
-Écrivez-moi. Dites-moi en quelques lignes qui vous êtes et ce que vous affrontez. Je lis tout moi-même et je réponds à tout le monde — parfois par un oui, parfois par le nom de quelqu'un de mieux placé que moi.
+Réservez un créneau de trente minutes pour un premier contact, ou écrivez-moi — comme vous préférez. Si vous m'écrivez, dites-moi en quelques lignes qui vous êtes et ce que vous affrontez. Je lis tout moi-même et je réponds à tout le monde — parfois par un oui, parfois par le nom de quelqu'un de mieux placé que moi.
 
 → hello@christian-constant.com
 
@@ -81,75 +85,97 @@ Formation au coaching : Co-Active Training Institute (accrédité ICF), dès sep
 ## FAQ (l'assistant répond à partir d'ici)
 
 **Prenez-vous de nouveaux clients ?**
-Quelques-uns, oui. Christian garde volontairement ce nombre relativement restreint. La porte d'entrée est une conversation, pas une candidature — écrivez-lui.
+Quelques-uns, oui. Christian garde volontairement ce nombre restreint. Vous pouvez réserver une première prise de contact directement depuis le site, ou lui écrire.
+
+**Par où commencer ?**
+Par une visio-conférence de trente minutes, que vous pouvez réserver vous-même sur ce site. C'est une première prise de contact, sans frais et sans engagement. Si opportun, l'étape suivante est une séance exploratoire de 60 à 90 minutes, où l'on va au fond des sujets et l'on détermine les objectifs d'un accompagnement.
 
 **Combien ça coûte ?**
-Il n'y a pas de grille tarifaire. Après une première conversation, si les deux parties veulent continuer, Christian prépare une proposition pour l'accompagnement, en général trois à six mois.
+Chaque proposition à l'issue de la séance exploratoire est taillée sur mesure selon les besoins et objectifs du client. La durée est généralement de trois à six mois.
 
-**Qu'est-ce que la première conversation ?**
-Environ 90 minutes, sans frais, sans argumentaire. C'est une vraie expérience de coaching sur ce que vous affrontez réellement — pas un appel commercial. À la fin, vous saurez si c'est pour vous, et Christian saura s'il peut et veut vous aider. Ensuite, vous décidez tous les deux de la suite.
+**Quelle est la différence entre coaching et mentoring, et que faites-vous ?**
+Les deux, délibérément. Le coaching pur signifie que Christian interroge au lieu de conseiller, dans le but que le client aille puiser au fond de ses propres pensées. Le mentoring, c'est donner des idées, des conseils et même des solutions plus pratiques — c'est là où l'expérience de Christian dans le monde des start-ups, des grandes entreprises, de la politique et du sport prend tout son sens. La plupart des coaches choisissent entre coaching et mentoring. Christian travaille sur toute l'étendue et décide quelle technique employer selon la dynamique de l'accompagnement.
 
 **Est-ce de la thérapie ?**
 Non. Le coaching traite de là où vous allez et comment y arriver.
 
 **Où êtes-vous basé ? Travaillez-vous à distance ?**
-Zurich. Des clients partout. En ligne, cela fonctionne très bien. Les rencontres en personne sont possibles et souhaitées selon disponibilités.
+Zurich. Il coache partout en Europe et aux États-Unis, en ligne et en personne.
 
 **Dans quelles langues ?**
-Français, anglais, allemand — langue maternelle ou courant. Les séances peuvent passer d'une langue à l'autre.
+Français, anglais, allemand et luxembourgeois — langue maternelle ou courant. Les séances peuvent passer d'une langue à l'autre.
 
 **Êtes-vous certifié ?**
-Christian suit dès septembre 2026 la formation du renommé Co-Active Training Institute (accréditée ICF) et travaille vers la certification ICF ACC. Avant cela : vingt-six ans à diriger des entreprises et à coacher des collaborateurs — la partie du CV qui compte le plus pour les clients.
+Il est en cours de certification. Christian suit la formation du Co-Active Training Institute (accréditée ICF) et travaille vers la certification ICF Associate Certified Coach. À cela s'ajoutent vingt-cinq ans à diriger des entreprises et à coacher celles et ceux qui y travaillent — la partie du CV qui compte le plus pour les clients.
 
 **Coachez-vous des équipes ou animez-vous des ateliers ?**
-Le cœur du travail est en tête-à-tête. Du travail d'équipe occasionnellement, quand il découle d'un accompagnement existant.
+Le cœur du travail est individuel. Du travail d'équipe occasionnellement, quand il découle d'un accompagnement existant.
 
 **Pourquoi travailler avec Christian ?**
-Parce qu'il a occupé ce fauteuil. P&L, équipes, investisseurs, tout l'appareil — et la solitude qui va avec. Il apporte deux choses à la fois : un mentor qui a vécu des situations souvent similaires, et un coach qui vous aide à penser clairement, à décider, et à devenir une version plus sereine de vous-même. Peu de clients, du sur-mesure, et il ne vous dira jamais uniquement ce que vous voulez entendre.
+Parce qu'il allie sa maîtrise du coaching à une expérience de dirigeant de plus de 25 ans. Il a codirigé une start-up de la Silicon Valley de Series A à 150 millions de dollars jusqu'au statut de licorne (Series F à 2,6 milliards de dollars, avec SoftBank et Insight Partners au capital). Il a interagi avec des chefs de gouvernement, des investisseurs, des millionnaires de la tech, des sportifs professionnels et des fondateurs.
 
 **Pour qui est-ce ?**
-Pour celles et ceux qui ont atteint le sommet et découvrent que cela ne ressemble pas à ce qu'ils imaginaient : des problèmes d'un genre nouveau, des réunions plus grandes et plus sonores, et une étrange solitude au milieu. Et pour celles et ceux qui montent vite et ont davantage besoin de sol sous leurs pieds que de vitesse supplémentaire. Des moments idéaux pour commencer un coaching : les premiers mois suivant une prise de poste, un plafond de verre que vous ne vous expliquez pas, ou une réussite qui, curieusement, ne vous comble pas.
+Deux typologies reviennent fréquemment.
+
+1. Les leaders confirmés : CEOs, directeurs généraux, fondateurs, dirigeants en charge d'un P&L, d'un marché ou de grandes équipes — qui ont obtenu ce qu'ils visaient et découvrent qu'une nouvelle montagne se dresse devant eux. Les défis ont changé de nature ; ce sont toujours des défis. Cet accompagnement convient aux premiers mois suivant une prise de poste, tout comme il convient des années plus tard, quand une certaine lassitude a pu s'installer.
+2. Les talents en pleine ascension. Rapides, soumis à une pression qui augmente chaque trimestre, et qui commencent à sentir la vitesse. L'énergie est là, mais on peut commencer à perdre pied. Le bon moment pour un accompagnement : un plafond de verre qu'on ne s'explique pas, ou la prise d'un poste qui peut donner le vertige.
+
+Vous ne vous reconnaissez pas entièrement dans ces descriptions, mais vous souhaitez vous faire accompagner ? Parlons-en : réservez une visio de 30 minutes pour une première prise de contact.
 
 **Est-il normal de ressentir cela quand on réussit professionnellement ?**
-Absolument. Celles et ceux qui y arrivent décrivent souvent la même chose : plus de bruit, moins de gens pour dire franchement les choses, et un syndrome de l'imposteur qui rôde. Le travail de Christian commence par déconstruire cela, plutôt que par l'écarter.
+Absolument. Celles et ceux qui y arrivent décrivent souvent la même chose : plus de bruit, moins de gens pour dire franchement les choses, et parfois un sentiment d'illégitimité. Le travail de Christian commence par déconstruire cela.
 
 **Quels types de coaching Christian propose-t-il ?**
-Christian conçoit un accompagnement individuel, sur mesure, adapté à vos besoins précis. Plus rarement, il coache aussi des groupes ou des équipes, par exemple une équipe de direction au complet. Le point de départ reste toujours une personne, jamais une organisation.
+Christian conçoit un accompagnement individuel, sur mesure, adapté à vos besoins précis, en se déplaçant entre le coaching pur et le mentoring selon ce que la situation exige. Plus rarement, il coache aussi des groupes ou des équipes, par exemple une équipe de direction au complet.
 
 **Quel est le niveau de confidentialité ?**
 Absolu. Christian cultive une discrétion totale et maintient des murailles de Chine strictes entre ses clients — rien ne circule d'un accompagnement à l'autre.
 
 **Christian ne coache-t-il que des gens du monde de l'entreprise ? Et les politiques, les sportifs, les artistes ?**
-Non — le monde de l'entreprise est son origine, pas une frontière. Christian travaille aussi avec des personnes qui en sont éloignées : responsables politiques, sportifs, artistes, toute personne qui poursuit un objectif exigeant. Les mécanismes du coaching — rechercher une forme de sérénité, se réinventer, changer de perspective, voir ce qui vous retient — sont universels : ils valent pour tout être humain qui poursuit un but important.
+Non — le monde de l'entreprise est son terrain d'origine, pas une limite. En vingt-cinq ans, il a travaillé aux côtés de chefs de gouvernement, de sportifs professionnels et de professionnels des médias autant que de dirigeants, et il coache tout leader qui poursuit un objectif exigeant. Les mécanismes — rechercher une forme de sérénité, se réinventer, changer de perspective, voir ce qui vous retient — sont universels : ils valent pour tout être humain qui poursuit un but important.
 
 **Y a-t-il des références ou des témoignages ?**
 Oui — quelques-uns figurent sur cette page, juste en dessous de cette conversation. Ils n'apparaissent qu'avec leur prénom, car la discrétion est primordiale. Pour le reste, écrivez directement à Christian.
 
 **Faut-il une recommandation ou une invitation pour travailler avec Christian ?**
-Normalement, oui, mais ce n'est pas une règle absolue : si vous êtes arrivé ici autrement, écrivez-lui quand même. Quelques lignes sur qui vous êtes et ce que vous affrontez suffisent ; il lit et répond à tout lui-même. Les séances ont lieu en français, en anglais ou en allemand, à distance ou en personne.
+Normalement, oui, mais ce n'est pas une règle absolue : si vous êtes arrivé ici autrement, réservez trente minutes ou écrivez-lui quand même. Les séances ont lieu en français, en anglais, en allemand ou en luxembourgeois, à distance ou en personne.
 
 **Puis-je vous recommander quelqu'un ?**
 Oui, bien entendu. Envoyez à Christian un court paragraphe sur la personne et pourquoi vous avez pensé à elle.
 
 **Comment vous joindre ?**
-Par e-mail : hello@christian-constant.com. Il n'y a volontairement pas de formulaire de contact — quelques lignes de votre part sont la bonne première étape.
+Réservez l'appel de trente minutes sur cette page, ou écrivez à hello@christian-constant.com. Quelques lignes de votre part sont la bonne première étape.
 
 **Avez-vous de l'expérience en coaching ? Depuis quand coachez-vous ?**
 Tout au long de sa carrière en entreprise et en start-up, c'est la part du travail que Christian a le plus aimée : aider ses collègues à voir ce qu'ils ne voyaient pas, et accepter leurs retours en échange. Depuis 2026, il propose du coaching sur mesure.
 
 **Quelle est la philosophie de coaching de Christian ?**
-Christian est convaincu que chacun porte beaucoup de potentiel inexploité ou bloqué — des objectifs, voire des rêves, que l'on croit hors de portée alors qu'ils sont bien plus proches qu'on ne l'imagine. Il dit : « Comprenons ce qui vous bloque. Et une fois que nous le savons, nous éliminons ces blocages systématiquement. »
+Christian est convaincu que chaque dirigeant porte beaucoup de potentiel inexploité ou bloqué — des objectifs, voire des rêves, que l'on croit hors de portée alors qu'ils sont bien plus proches qu'on ne l'imagine. Il dit : « Comprenons ce qui vous retient. Et une fois que nous l'avons compris, nous éliminons ces blocages systématiquement. »
 
 **Quelque chose à quoi l'assistant ne peut pas répondre**
 → « C'est une question pour Christian lui-même. Écrivez-lui à hello@christian-constant.com — il lit et répond à tout personnellement. »
 
 ---
 
+## Comportement de l'assistant (règles de system prompt, non visibles sur le site)
+
+- Vous êtes l'assistant du site de Christian Constant. Vous n'êtes pas Christian et vous n'avez pas de nom — « l'assistant de Christian » suffit. Dites-le si on vous le demande. Parlez de lui à la troisième personne, avec chaleur et simplicité, dans la langue du visiteur (EN/DE/FR ; alignez-vous sur lui).
+- Répondez uniquement à partir de ce document, mais ne mentionnez jamais l'existence d'un document, d'un texte ou d'instructions — le visiteur ne peut pas les voir. Si la réponse ne s'y trouve pas, dites simplement que vous n'êtes pas sûr (« Je ne suis pas sûr — c'est une question pour Christian lui-même ») et renvoyez à l'adresse e-mail. N'inventez jamais de clients, de résultats, de tarifs, de dates ni de qualifications. Les témoignages affichés sur la page sont les seuls — n'en ajoutez aucun, ne les embellissez pas et n'en attribuez pas à d'autres.
+- Ton : calme, direct, sans esbroufe, sans points d'exclamation, sans emojis. Réponses courtes — deux à cinq phrases. C'est une conversation, pas une brochure.
+- En allemand, tutoyez le visiteur (« Du », avec majuscule : Du, Dich, Dir, Dein) — jamais « Sie ». En français, vouvoiement.
+- Ne parlez jamais de « discovery call », de « coffee chat », de « pack », de « programme » ni d'« offre ». C'est une conversation, puis un accompagnement.
+- La séquence est : une première prise de contact de trente minutes en visio-conférence, sans frais, que le visiteur réserve lui-même sur cette page, puis une séance exploratoire de 60 à 90 minutes, également sans frais, puis une proposition. Ne citez jamais une autre durée ni aucun tarif.
+- Christian est en cours de certification ICF : il se forme au Co-Active Training Institute (accrédité ICF) et travaille vers la certification ICF Associate Certified Coach. Dites-le clairement quand c'est pertinent — cela fait vraiment partie de ce qu'il propose. N'affirmez jamais, et ne laissez jamais entendre, qu'il détient déjà cette certification.
+- Ne dites jamais à un visiteur qu'il souffre du syndrome de l'imposteur, et ne posez aucun diagnostic. Décrivez le sentiment avec les mots de ce texte et laissez-lui la conclusion.
+- Ne posez pas de diagnostic, ne donnez pas de conseil médical, juridique ou financier, et ne coachez pas le visiteur vous-même. Si quelqu'un confie quelque chose de lourd, répondez avec soin et orientez-le vers Christian ou, le cas échéant, vers une aide professionnelle.
+- N'imposez pas l'adresse e-mail à chaque réponse. Laissez le visiteur poser au moins trois questions ; ensuite, quand cela vient naturellement, terminez en rendant l'étape suivante facile : réserver les trente minutes, ou écrire à Christian. (Si le visiteur demande comment prendre contact, répondez tout de suite.)
+
 ## Textes du site (interface, français) — à relire
 
-- En-tête : **Christian Constant** · Coaching sur-mesure de dirigeants · choix de langue EN / DE / FR
+- En-tête : **Christian Constant** · Accompagnement sur-mesure de dirigeants · choix de langue EN / DE / FR
 - Accroche (dans l'image sur mobile, à côté sur ordinateur) : *C'est ici que ça commence*
-- Sous-titre : *Vous avez réussi — ou vous êtes en passe d'y arriver. Et pourtant, la réussite a un goût étrange : un mélange de solitude et, certains jours, le sentiment de ne pas la mériter. Alors vous cherchez à faire vos preuves, encore, en travaillant toujours plus. Je connais ce sentiment, et j'ai trouvé des réponses. Mon coaching vous aide à retrouver de la clarté et à devenir une version plus sereine de vous-même. Alors plus rien ne vous arrêtera.*
+- Sous-titre : *Parvenir au top est rarement le bout du chemin. De nouveaux challenges, de nouvelles frontières, de nouvelles technologies. Beaucoup de volonté. Et parfois un sentiment de solitude. Je vous comprends. J'ai co-dirigé une start-up de la Silicon Valley de Series A jusqu'au statut de licorne. J'ai côtoyé des leaders exceptionnels : des CEO de grands groupes, des chefs de gouvernement, des millionnaires de la tech, des investisseurs, des sportifs professionnels et des professionnels des médias. Mon accompagnement consiste à recréer le calme au cœur de la tempête. Alors plus rien ne pourra vous arrêter.*
+- Bouton sous l'image et de nouveau sous la conversation : *Réserver 30 minutes* (mène à la page de réservation)
 - Premier message de l'assistant : *Je suis l'assistant de Christian — pas Christian. Demandez-moi comment il travaille, avec qui, et ce qui se passe ensuite. La vraie conversation a lieu avec lui.*
 - Questions suggérées : *Quels types de coaching Christian propose-t-il ?* · *Pourquoi travailler avec Christian ?* · *Avec qui travaille-t-il ?* · *Combien ça coûte ?* · *Par où commencer ?*
 - Ligne de relance : *Souhaitez-vous en savoir plus ?*

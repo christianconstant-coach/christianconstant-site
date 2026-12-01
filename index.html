@@ -107,7 +107,7 @@
   .hero .portrait img.is-on { opacity: 1; }
   @media (prefers-reduced-motion: reduce) { .hero .portrait img { transition: none; } }
   @media (max-width: 639px) {
-    .hero { gap: 1.1rem; grid-template-areas: "top" "sub"; }
+    .hero { gap: 1.1rem; grid-template-areas: "top" "sub" "cta"; }
     .hero .text { display: contents; }
     .hero .portrait { grid-area: top; width: 100%; aspect-ratio: 4 / 3; }
     .hero .portrait img { object-position: 50% 12%; }
@@ -130,6 +130,8 @@
     text-wrap: balance;
     max-width: 24ch;
   }
+  .hero .sub > p { margin: 0 0 0.85em; }
+  .hero .sub > p:last-child { margin-bottom: 0; }
   .hero .sub {
     margin: 1.2rem 0 0;
     font-size: 1rem;
@@ -266,6 +268,28 @@
   .legal .close { all: unset; cursor: pointer; font-family: var(--mono); font-size: 0.7rem; letter-spacing: 0.06em; color: var(--muted); margin-top: 0.4rem; }
   .legal .close:hover { color: var(--ink); text-decoration: underline; }
 
+  /* ---------- booking call-to-action ---------- */
+  .book {
+    font-family: var(--body); font-size: 0.92rem; font-weight: 500;
+    text-decoration: none; cursor: pointer; white-space: nowrap; text-align: center;
+    padding: 0.7rem 1.45rem; border-radius: 999px;
+    background: var(--accent); color: var(--accent-ink);
+    transition: opacity 120ms ease;
+  }
+  .book:hover { opacity: 0.88; }
+  .book:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
+  /* in the hero: stacked under the portrait on desktop, after the sub-headline on phones */
+  .aside { display: flex; flex-direction: column; gap: 1.05rem; align-items: stretch; }
+  .aside .portrait { order: 0; }                 /* .hero .portrait sets order:2 for the grid; reset it inside this flex column */
+  .aside .book { order: 1; align-self: center; }
+  @media (min-width: 640px) { .aside { order: 2; } }
+  @media (max-width: 639px) {
+    .aside { display: contents; }
+    .hero .aside .book { grid-area: cta; align-self: auto; margin: 0.7rem 0 0; }
+  }
+  /* after the conversation */
+  .book.after-chat { display: block; width: max-content; margin: 1.5rem auto 2.4rem; }
+
   /* ---------- desktop: wider stage ---------- */
   @media (min-width: 900px) {
     .wrap { width: min(100% - 4rem, 66rem); }
@@ -299,13 +323,20 @@
 
 <main class="wrap">
   <section class="hero">
-    <div class="portrait" id="portrait">
-      <img class="is-on" src="photo-2.jpg" width="1000" height="1200" alt="Christian Constant, seated outdoors in a garden, smiling" fetchpriority="high">
-      <img src="photo.jpg" width="1000" height="1200" alt="Christian Constant, mid-conversation, under a stone arcade" fetchpriority="low">
+    <div class="aside">
+      <div class="portrait" id="portrait">
+        <img class="is-on" src="photo-2.jpg" width="1000" height="1200" alt="Christian Constant, seated outdoors in a garden, smiling" fetchpriority="high">
+        <img src="photo.jpg" width="1000" height="1200" alt="Christian Constant, mid-conversation, under a stone arcade" fetchpriority="low">
+      </div>
+      <a class="book" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ1mHj41fWdeKhzph_WLWSLzHiwMJKh1Etp0rs-j9JCnl-0L4UPN2Dmj71Xnb6Zuowi9Rd-_fEhT" target="_blank" rel="noopener" data-i18n="book"></a>
     </div>
     <div class="text">
       <h1 data-i18n="hero">You have come to the right place</h1>
-      <p class="sub" data-i18n="sub">You have reached the top — or you are nearly there — and it doesn't feel the way you expected. Success can be oddly lonely, and some days you wonder whether you deserve it. So you bury yourself in more work. I have sat in that chair and found answers. My work is making it quiet enough to think clearly, and to be the calmer version of yourself. Then nothing stops you.</p>
+      <div class="sub">
+        <p data-i18n="sub1"></p>
+        <p data-i18n="sub2"></p>
+        <p data-i18n="sub3"></p>
+      </div>
     </div>
   </section>
 
@@ -322,6 +353,7 @@
     </form>
   </section>
   <p class="note" data-i18n="note">This is an assistant, not Christian. The real conversation happens with him.</p>
+  <a class="book after-chat" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ1mHj41fWdeKhzph_WLWSLzHiwMJKh1Etp0rs-j9JCnl-0L4UPN2Dmj71Xnb6Zuowi9Rd-_fEhT" target="_blank" rel="noopener" data-i18n="book"></a>
 
   <section class="voices" aria-labelledby="voicesTitle">
     <h2 id="voicesTitle" data-i18n="testimonials">Selected testimonials</h2>
@@ -369,7 +401,10 @@
     en: {
       name: "Christian Constant", tagline: "Tailor-Made Leadership Coaching",
       hero: "You have come to the right place",
-      sub: "You have reached the top — or you are nearly there — and it doesn't feel the way you expected. Success can be oddly lonely, and some days you wonder whether you deserve it. So you bury yourself in more work. I have sat in that chair and found answers. My work is making it quiet enough to think clearly, and to be the calmer version of yourself. Then nothing stops you.",
+      sub1: "Arriving at the top is not the end of the journey. New challenges, new horizons, new technologies. A lot of excitement. And sometimes a sense of loneliness.",
+      sub2: "I understand how you feel. I co-led a Silicon Valley start-up from Series A to unicorn status. I have served and learned from great leaders, CEOs of large corporations, heads of government, tech millionaires, investors, professional athletes and media professionals.",
+      sub3: "My work is making it quiet enough to think clearly. Then nothing can stop you.",
+      book: "Book 30 minutes",
       placeholder: "Ask your own question",
       askLabel: "Your question", send: "Send",
       note: "This is an assistant, not Christian. The real conversation happens with him.",
@@ -391,9 +426,12 @@
       privacyBody: "<p>This site has no accounts and no cookies. Page views are counted anonymously — only the date and the page language, no IP address, device or location.</p><p>The conversation on this page is answered by an AI assistant. What you type is sent to Anthropic (USA) to generate the reply. Questions and answers are kept anonymously — without IP address, device or location — so that Christian can improve the assistant. Please don't share anything confidential here — that is what the conversation with Christian is for.</p><p>Questions about your data: " + EMAIL + ".</p>"
     },
     de: {
-      name: "Christian Constant", tagline: "Tailor-Made Leadership Coaching",
+      name: "Christian Constant", tagline: "Executive Coaching",
       hero: "Hier bist Du richtig",
-      sub: "Du hast es an die Spitze geschafft – oder bist auf dem Weg dorthin – und es fühlt sich anders an, als Du erwartet hast. Seltsam einsam, und an manchen Tagen fragst Du Dich, ob Du es verdient hast. Also arbeitest Du noch härter. Ich kenne das und habe Antworten gefunden. Mein Coaching bringt Ruhe und Klarheit, damit Du zur souveräneren Version Deiner selbst findest. Dann hält Dich nichts mehr auf.",
+      sub1: "Top Manager zu werden ist nicht das Ende der Reise. Neue Herausforderungen, neue Horizonte, neue Technologien. Viel Spannendes, sicherlich. Und manchmal ein Gefühl von Einsamkeit.",
+      sub2: "Ich weiss, wie sich das anfühlt. Ich habe ein Silicon-Valley-Start-up von der Series A bis zum Unicorn mitgeführt. Ich habe mit grossartigen Führungspersönlichkeiten gearbeitet und von ihnen gelernt: CEOs grosser Konzerne, Regierungschefs, Tech-Millionäre, Investoren, Profisportler, Medienleute…",
+      sub3: "Mein Coaching schafft die Souveränität, mit der man glasklar denken kann. Dann hält einen nichts mehr auf.",
+      book: "30 Minuten buchen",
       placeholder: "Stell Deine Frage",
       askLabel: "Deine Frage", send: "Senden",
       note: "Das ist ein Assistent, nicht Christian. Das echte Gespräch findet mit ihm statt.",
@@ -415,9 +453,12 @@
       privacyBody: "<p>Diese Seite hat keine Konten und keine Cookies. Seitenaufrufe werden anonym gezählt – nur Datum und Sprache, ohne IP-Adresse, Gerät oder Standort.</p><p>Das Gespräch auf dieser Seite beantwortet ein KI-Assistent. Was Du eingibst, wird zur Erzeugung der Antwort an Anthropic (USA) übermittelt. Fragen und Antworten werden anonym gespeichert – ohne IP-Adresse, Gerät oder Standort –, damit Christian den Assistenten verbessern kann. Bitte teile hier nichts Vertrauliches – dafür ist das Gespräch mit Christian da.</p><p>Fragen zu Deinen Daten: " + EMAIL + ".</p>"
     },
     fr: {
-      name: "Christian Constant", tagline: "Coaching sur-mesure de dirigeants",
+      name: "Christian Constant", tagline: "Accompagnement sur-mesure de dirigeants",
       hero: "C'est ici que ça commence",
-      sub: "Vous avez réussi — ou vous êtes en passe d'y arriver. Et pourtant, la réussite a un goût étrange : un mélange de solitude et, certains jours, le sentiment de ne pas la mériter. Alors vous cherchez à faire vos preuves, encore, en travaillant toujours plus. Je connais ce sentiment, et j'ai trouvé des réponses. Mon coaching vous aide à retrouver de la clarté et à devenir une version plus sereine de vous-même. Alors plus rien ne vous arrêtera.",
+      sub1: "Parvenir au top est rarement le bout du chemin. De nouveaux challenges, de nouvelles frontières, de nouvelles technologies. Beaucoup de volonté. Et parfois un sentiment de solitude.",
+      sub2: "Je vous comprends. J'ai co-dirigé une start-up de la Silicon Valley de Series A jusqu'au statut de licorne. J'ai côtoyé des leaders exceptionnels : des CEO de grands groupes, des chefs de gouvernement, des millionnaires de la tech, des investisseurs, des sportifs professionnels et des professionnels des médias.",
+      sub3: "Mon accompagnement consiste à recréer le calme au cœur de la tempête. Alors plus rien ne pourra vous arrêter.",
+      book: "Réserver 30 minutes",
       placeholder: "Posez votre question",
       askLabel: "Votre question", send: "Envoyer",
       note: "Ceci est un assistant, pas Christian. La vraie conversation a lieu avec lui.",
