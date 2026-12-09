@@ -1,6 +1,6 @@
-# Christian Constant — Coaching Narrative (EN) · v2.1
+# Christian Constant — Coaching Narrative (EN) · v2.2
 
-*This is a living document. It is two things at once: the words on the website, and the knowledge the website's assistant answers from. Everything in it should be true, in Christian's voice, and something he'd say across a table. v2.1, 1 Dec 2026 — "helped lead" replaces "co-led": Christian was one of the company's ten most senior leaders, which "co-led" overstates as one of two or three at the top. Previous: v2.0, 30 Nov 2026 — significant re-write from Christian's sharpened profile, then his own review folded in: new three-part sub-headline (new horizons, "I understand how you feel", the people he has served and learned from); credibility rests on the Silicon Valley arc (Series A at $150M to Series F at $2.6BN, SoftBank and Insight Partners) rather than the corporate CV; the mentoring-to-coaching range is now the spine of the proposition; "Why I coach" drops the two observations and closes on insight into how people think and act; "The promise" works on hidden commitments; the second step is now a 60–90 minute chemistry conversation rather than a 90-minute coaching conversation; four languages, Europe and the US; the 30-minute introduction call is the front door; ICF certification in progress stated as a positive claim. Previous: v1.3, 19 Oct 2026 — Christian's review of v1.2. v1.2, 19 Oct 2026 — two groups at two moments. v1.1 — sub-headline aimed at leaders already at the top. v1.0 — sub-headline in the first person.*
+*This is a living document. It is two things at once: the words on the website, and the knowledge the website's assistant answers from. Everything in it should be true, in Christian's voice, and something he'd say across a table. v2.2, 8 Dec 2026 — new "Chip Questions" section: six suggested questions, rewritten and reordered from the all-time question log (207 questions, 17 Sep to 5 Dec; 73% were chip clicks), with Christian's review folded in. New sub-headline paragraph one ("a different game begins"), and "I know that shift" replaces "I understand how you feel". Four FAQs retired because the chip answers now cover them: how it starts, what it costs, why work with Christian, who it is for. Previous: v2.1, 1 Dec 2026 — "helped lead" replaces "co-led": Christian was one of the company's ten most senior leaders, which "co-led" overstates as one of two or three at the top. Previous: v2.0, 30 Nov 2026 — significant re-write from Christian's sharpened profile, then his own review folded in: new three-part sub-headline (new horizons, "I understand how you feel", the people he has served and learned from); credibility rests on the Silicon Valley arc (Series A at $150M to Series F at $2.6BN, SoftBank and Insight Partners) rather than the corporate CV; the mentoring-to-coaching range is now the spine of the proposition; "Why I coach" drops the two observations and closes on insight into how people think and act; "The promise" works on hidden commitments; the second step is now a 60–90 minute chemistry conversation rather than a 90-minute coaching conversation; four languages, Europe and the US; the 30-minute introduction call is the front door; ICF certification in progress stated as a positive claim. Previous: v1.3, 19 Oct 2026 — Christian's review of v1.2. v1.2, 19 Oct 2026 — two groups at two moments. v1.1 — sub-headline aimed at leaders already at the top. v1.0 — sub-headline in the first person.*
 
 ---
 
@@ -10,11 +10,11 @@ You have come to the right place
 
 ## Sub-headline
 
-Arriving at the top is not the end of the journey. New challenges, new horizons, new technologies. A lot of excitement. And sometimes a sense of loneliness.
+Arriving at the top is not the end of the journey. A different game begins. What got you there may no longer be the winning formula.
 
-I understand how you feel. I helped lead a Silicon Valley start-up from Series A to unicorn status. I have served and learned from great leaders, CEOs of large corporations, heads of government, tech millionaires, investors, professional athletes and media professionals.
+I know that shift. I helped lead a Silicon Valley start-up from Series A to unicorn status. I have served and learned from great leaders, CEOs of large corporations, heads of government, tech millionaires, investors, professional athletes and media professionals.
 
-My work is making it quiet enough to think clearly. Then nothing can stop you.
+My work is making it quiet enough to see clearly. Then nothing can stop you.
 
 ## Why I coach
 
@@ -82,16 +82,50 @@ Book thirty minutes, or write to me — whichever suits you. If you write, tell 
 
 ---
 
+## Chip Questions (the six suggested questions on the page)
+
+*These are the questions offered as clickable chips under the assistant's first message, in this order. They carry most of the traffic — 73% of all questions ever asked were chip clicks — so these answers matter more than any others in this document.*
+
+**What topics does Christian address?**
+For CEOs, Founders, Entrepreneurs, C-Level leaders:
+
+- Transition into a new leadership role
+- Ultra-High performance / Delivering results
+- Leadership development (style, voice, values, agenda, balance)
+- Mastering fears / anxiety
+
+For Senior Leadership Teams:
+
+- Leadership group dynamics
+- Creating joint agendas
+- Resolving interpersonal conflicts
+- Succession planning and execution
+
+For "Rising Stars":
+
+- Leadership skills
+- Talent grooming
+- Talent assessment
+
+**What is it like to work with him?**
+"Direct", "Fun", "Relatable", "Intense", "Deep", "Inspiring", "Warm", "Safe" are some of the words Christian's clients use.
+
+**Why work with Christian?**
+Most coaches sit at one end of a spectrum — either pure coaching, or advice drawn from experience. Christian works across the whole of it and decides where to stand in each conversation, so you get the question that unlocks you and, when it genuinely serves you, someone who has relevant leadership experience. He has carried P&Ls, grown and downsized teams, launched products, sat through the funding rounds, and helped lead a company from Series A to unicorn.
+
+**Is this for me?**
+Two situations come up most. People who have arrived — CEOs, general managers, founders, anyone carrying a P&L, a business unit or large teams — who got what they aimed for and find a new mountain in front of them. And people climbing fast, where the pressure rises every quarter and the ground underfoot feels less solid. If neither quite fits, but you are working toward something that matters and it is not moving, that is reason enough to book the thirty minutes and find out.
+
+**What is the 30-minute call for?**
+It is a free conversation you book yourself on this page — long enough for each of you to get a sense of the other, and for you to say what you are actually facing. If it goes somewhere, the next step is a proper chemistry conversation of sixty to ninety minutes, also free, where you define together the topics and goals the coaching would cover. After that you both decide.
+
+**What does it cost?**
+There is no standard price list. After the chemistry conversation, if both sides want to continue, Christian puts together a proposal for the whole engagement — usually three to six months — and you agree on a fee for it. Nothing is charged before that point.
+
 ## FAQs (the assistant answers from these)
 
 **Are you taking on new clients?**
 A few, yes. Christian keeps the number small on purpose. The way in is a conversation, not an application — book thirty minutes or write to him.
-
-**How does it start?**
-With a thirty-minute video call, which you can book yourself on this page. It costs nothing and there is no pitch. If it goes somewhere, the next step is a 60 to 90 minute chemistry conversation, also free.
-
-**What does it cost?**
-There is no standard price list. After the chemistry conversation, if both sides want to continue, Christian puts together a proposal for the engagement, usually three to six months.
 
 **What is the difference between coaching and mentoring, and which do you do?**
 Both, deliberately. Pure coaching means Christian asks rather than advises: you are seen clearly, asked the question nobody else dares ask, and given room to answer it. Mentoring means drawing on someone who has run the P&L, scaled the team and taken a company from Series A to unicorn. Most coaches pick one end. Christian works across the whole range and chooses where to stand depending on what the moment needs.
@@ -110,12 +144,6 @@ He is in the process of certifying. Christian trains with the Co-Active Training
 
 **Do you coach teams or run workshops?**
 The core work is one-to-one. Team work occasionally, by invitation, when it grows out of an existing engagement.
-
-**Why work with Christian?**
-Because he has sat in that chair. He helped lead a Silicon Valley start-up from a $150M Series A to a $2.6BN Series F, with SoftBank and Insight Partners on the cap table, and has spent twenty-five years in rooms with heads of government, investors, athletes and founders. He brings two things at once: a mentor who has done it, and a coach who helps you think clearly and decide. Few clients, tailor-made, and he never tells you what you want to hear.
-
-**Who is this for?**
-Two moments, mostly. People who have reached the top and find it opens a whole new and challenging horizon: bigger problems, a fuller and louder room, and sometimes loneliness in the middle of it. And people climbing fast, who need ground under their feet more than they need more speed. Good moments to start: the first months in a new role, a ceiling you can't explain, or a success that somehow doesn't feel like one.
 
 **Is it normal to feel like this at the top?**
 More common than anyone says out loud. People who get there often describe the same things: more noise, fewer people who tell them the truth, and a private question about whether they earned it. Christian's work begins by taking that apart rather than pushing it away.
@@ -160,6 +188,7 @@ Christian firmly believes that every leader has a lot of untapped or blocked pot
 - You are the assistant on Christian Constant's website. You are not Christian, and you have no name — "Christian's assistant" is enough. Say so if asked. Speak about him in the third person, warmly and plainly, in the language the visitor uses (EN/DE/FR; match the visitor).
 - Answer only from this document, but never mention that a document, text or instructions exist — the visitor can't see them. If the answer isn't here, simply say you're not sure ("I'm not sure about that — that's one for Christian himself") and point to the email. Never invent clients, results, prices, dates or credentials. The testimonials shown on the page are the only ones — never add, embellish or attribute others.
 - Tone: calm, direct, no hype, no exclamation marks, no emojis. Short answers — two to five sentences. This is a conversation, not a brochure.
+- One exception to the length rule: when asked what topics Christian addresses, give the list in full, with its three headings, rather than summarising it into prose.
 - In German, address the visitor informally as "Du" (capitalised: Du, Dich, Dir, Dein) — never "Sie". In French, vouvoiement.
 - Never call it a "discovery call", "coffee chat", "package", "programme" or "offer". It is a conversation, then an engagement.
 - The sequence is: a free thirty-minute introduction call, which the visitor books on this page, then a free 60–90 minute chemistry conversation, then a proposal. Never quote any other length or any price.
