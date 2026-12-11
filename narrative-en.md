@@ -10,7 +10,7 @@ You have come to the right place
 
 ## Sub-headline
 
-Arriving at the top is not the end of the journey. A different game begins. What got you there may no longer be the winning formula.
+Promotion, appointment, hypergrowth... breaking through is not the end of the journey. A different game begins. With new rules. What got you there may no longer be the winning formula.
 
 I know that shift. I helped lead a Silicon Valley start-up from Series A to unicorn status. I have served and learned from great leaders, CEOs of large corporations, heads of government, tech millionaires, investors, professional athletes and media professionals.
 

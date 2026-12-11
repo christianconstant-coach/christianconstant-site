@@ -10,7 +10,7 @@ Hier bist Du richtig
 
 ## Sub-Headline
 
-Es an die Spitze schaffen ist nicht das Ende der Reise. Ein neues Spiel beginnt. Mit neuen Regeln. Was bisher funktionierte, reicht nicht mehr.
+Beförderung, Ernennung, Hypergrowth... Ein Durchbruch ist nicht das Ende der Reise. Ein neues Spiel beginnt. Mit neuen Regeln. Was bisher funktionierte, reicht nicht mehr.
 
 Ich kenne das. Ich habe ein Silicon-Valley-Start-up vom Series A bis zum Unicorn mitgeführt. Ich habe mit grossartigen Führungspersönlichkeiten gearbeitet und von ihnen gelernt: CEOs grosser Konzerne, Regierungschefs, Tech-Millionäre, Investoren, Profisportler, Medienleute…
 
@@ -198,7 +198,7 @@ Christian ist überzeugt, dass in jeder Führungspersönlichkeit viel ungenutzte
 
 - Kopfzeile: **Christian Constant** · Executive Coaching · Sprachwahl EN / DE / FR
 - Headline (im Bild auf dem Handy, neben dem Bild auf dem Laptop): *Hier bist Du richtig*
-- Sub-Headline: *Es an die Spitze schaffen ist nicht das Ende der Reise. Ein neues Spiel beginnt. Mit neuen Regeln. Was bisher funktionierte, reicht nicht mehr. Ich kenne das. Ich habe ein Silicon-Valley-Start-up vom Series A bis zum Unicorn mitgeführt. Ich habe mit grossartigen Führungspersönlichkeiten gearbeitet und von ihnen gelernt: CEOs grosser Konzerne, Regierungschefs, Tech-Millionäre, Investoren, Profisportler, Medienleute… Mein Coaching schafft die Souveränität, mit der man sich sammelt und neu aufstellt. Dann hält einen nichts mehr auf.*
+- Sub-Headline: *Beförderung, Ernennung, Hypergrowth... Ein Durchbruch ist nicht das Ende der Reise. Ein neues Spiel beginnt. Mit neuen Regeln. Was bisher funktionierte, reicht nicht mehr. Ich kenne das. Ich habe ein Silicon-Valley-Start-up vom Series A bis zum Unicorn mitgeführt. Ich habe mit grossartigen Führungspersönlichkeiten gearbeitet und von ihnen gelernt: CEOs grosser Konzerne, Regierungschefs, Tech-Millionäre, Investoren, Profisportler, Medienleute… Mein Coaching schafft die Souveränität, mit der man sich sammelt und neu aufstellt. Dann hält einen nichts mehr auf.*
 - Button unter dem Bild und nochmals unter dem Gespräch: *30 Minuten buchen* (führt zur Terminseite)
 - Erste Nachricht des Assistenten: *Ich bin Christians Assistent — nicht Christian. Frag mich, wie er arbeitet, mit wem, und wie es weitergeht. Das echte Gespräch findet mit ihm statt.*
 - Vorgeschlagene Fragen: *Welche Themen bearbeitet Christian?* · *Wie ist es, mit ihm zu arbeiten?* · *Warum mit Christian arbeiten?* · *Ist das etwas für mich?* · *Wofür ist das 30-Minuten-Gespräch?* · *Was kostet das?*

@@ -10,7 +10,7 @@ C'est ici que ça commence
 
 ## Sous-titre
 
-Parvenir aux responsabilités est rarement l'aboutissement d'une carrière. Une nouvelle partie commence. Avec de nouvelles règles du jeu. Ce qui fonctionnait avant n'est plus la recette gagnante.
+Promotion, nomination, hypercroissance... Quand on pense toucher au but, une autre partie commence. Avec de nouvelles règles. Ce qui fonctionnait avant n'est plus la recette gagnante.
 
 Je connais ce basculement. J'ai été l'un des dirigeants d'une start-up de la Silicon Valley passée de Series A au statut de licorne. J'ai côtoyé des leaders exceptionnels : des CEO de grands groupes, des chefs de gouvernement, des millionnaires de la tech, des investisseurs, des sportifs professionnels et des professionnels des médias.
 
@@ -198,7 +198,7 @@ Christian est convaincu que chaque dirigeant porte beaucoup de potentiel inexplo
 
 - En-tête : **Christian Constant** · Accompagnement sur-mesure de dirigeants · choix de langue EN / DE / FR
 - Accroche (dans l'image sur mobile, à côté sur ordinateur) : *C'est ici que ça commence*
-- Sous-titre : *Parvenir aux responsabilités est rarement l'aboutissement d'une carrière. Une nouvelle partie commence. Avec de nouvelles règles du jeu. Ce qui fonctionnait avant n'est plus la recette gagnante. Je connais ce basculement. J'ai été l'un des dirigeants d'une start-up de la Silicon Valley passée de Series A au statut de licorne. J'ai côtoyé des leaders exceptionnels : des CEO de grands groupes, des chefs de gouvernement, des millionnaires de la tech, des investisseurs, des sportifs professionnels et des professionnels des médias. Mon accompagnement consiste à recréer le calme et la clarté autour de vous. Alors plus rien ne pourra vous arrêter.*
+- Sous-titre : *Promotion, nomination, hypercroissance... Quand on pense toucher au but, une autre partie commence. Avec de nouvelles règles. Ce qui fonctionnait avant n'est plus la recette gagnante. Je connais ce basculement. J'ai été l'un des dirigeants d'une start-up de la Silicon Valley passée de Series A au statut de licorne. J'ai côtoyé des leaders exceptionnels : des CEO de grands groupes, des chefs de gouvernement, des millionnaires de la tech, des investisseurs, des sportifs professionnels et des professionnels des médias. Mon accompagnement consiste à recréer le calme et la clarté autour de vous. Alors plus rien ne pourra vous arrêter.*
 - Bouton sous l'image et de nouveau sous la conversation : *Réserver 30 minutes* (mène à la page de réservation)
 - Premier message de l'assistant : *Je suis l'assistant de Christian — pas Christian. Demandez-moi comment il travaille, avec qui, et ce qui se passe ensuite. La vraie conversation a lieu avec lui.*
 - Questions suggérées : *Quels sujets Christian aborde-t-il ?* · *Comment est-ce de travailler avec lui ?* · *Pourquoi travailler avec Christian ?* · *Est-ce que c'est pour moi ?* · *À quoi sert le call de 30 minutes ?* · *Combien ça coûte ?*
