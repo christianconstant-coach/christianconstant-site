@@ -247,14 +247,27 @@
   /* ---------- testimonials ---------- */
   .voices { margin-top: 3rem; }
   .voices h2 { font-family: var(--mono); font-size: 0.7rem; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); margin: 0 0 1.2rem; }
-  .quotes { display: grid; gap: 1.6rem; }
-  .quotes figure { margin: 0; padding-left: 1rem; border-left: 2px solid var(--line); }
+  .quotes { position: relative; max-width: 44rem; transition: min-height 420ms ease; }
+  .quotes figure {
+    margin: 0; padding-left: 1rem; border-left: 2px solid var(--line);
+    position: absolute; top: 0; left: 0; right: 0;
+    opacity: 0; visibility: hidden; transition: opacity 520ms ease, visibility 520ms;
+  }
+  .quotes figure.is-on { opacity: 1; visibility: visible; }
   .quotes blockquote { margin: 0; font-family: var(--display); font-size: 1.08rem; line-height: 1.5; color: var(--ink); text-wrap: pretty; }
   .quotes blockquote::before { content: "“"; } .quotes blockquote::after { content: "”"; }
   html[lang="de"] .quotes blockquote::before { content: "„"; } html[lang="de"] .quotes blockquote::after { content: "“"; }
   html[lang="fr"] .quotes blockquote::before { content: "«\00a0"; } html[lang="fr"] .quotes blockquote::after { content: "\00a0»"; }
   .quotes figcaption { margin-top: 0.7rem; font-family: var(--mono); font-size: 0.72rem; letter-spacing: 0.04em; color: var(--muted); }
-  @media (min-width: 900px) { .quotes { grid-template-columns: repeat(3, 1fr); gap: 2.5rem; align-items: start; } }
+  .dots { display: flex; gap: 0.55rem; margin-top: 1.3rem; }
+  .dots button {
+    all: unset; width: 7px; height: 7px; border-radius: 50%;
+    background: var(--line); cursor: pointer; transition: background 200ms ease;
+  }
+  .dots button:hover { background: var(--muted); }
+  .dots button[aria-current="true"] { background: var(--muted); }
+  .dots button:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
+  @media (prefers-reduced-motion: reduce) { .quotes, .quotes figure { transition: none; } }
 
   /* ---------- legal panel ---------- */
   .legal[hidden] { display: none; }
@@ -357,9 +370,9 @@
 
   <section class="voices" aria-labelledby="voicesTitle">
     <h2 id="voicesTitle" data-i18n="testimonials">Selected testimonials</h2>
-    <div class="quotes">
-      <figure>
-        <blockquote data-i18n="v1">Over time, Christian, you haven’t just taught me strategy and execution — you’ve challenged me to question my assumptions and see the landscape from entirely new perspectives. Thank you for always listening closely, giving honest feedback, and investing in my mindset and professional growth. You didn’t just help me navigate complex problems; you showed me that my highest potential was always just the next milestone.</blockquote>
+    <div class="quotes" id="quotes">
+      <figure class="is-on">
+        <blockquote data-i18n="v1">Christian has challenged me hard to question my assumptions and made me see the world from entirely new perspectives. He listens closely, then gives honest and direct feedback. Game-changing.</blockquote>
         <figcaption data-i18n="v1c">Alen (42), Start-up Founder, Balkans</figcaption>
       </figure>
       <figure>
@@ -370,7 +383,12 @@
         <blockquote data-i18n="v3">Christian challenges me to question my assumptions and think through problems from different perspectives. He listens carefully, provides thoughtful guidance and honest feedback, and has made a meaningful impact on my professional development. I highly recommend him as a coach.</blockquote>
         <figcaption data-i18n="v3c">Jana (37), Head of Operations, Scale-up Tech Company, Switzerland</figcaption>
       </figure>
+      <figure>
+        <blockquote data-i18n="v4">Christian’s coaching is inspiring: it helped me reconnect with what truly matters and move forward with greater clarity and confidence.</blockquote>
+        <figcaption data-i18n="v4c">Helen, Executive at Salesforce, EMEA Region</figcaption>
+      </figure>
     </div>
+    <div class="dots" id="quoteDots"></div>
   </section>
 
   <section class="legal" id="legal" hidden>
@@ -409,12 +427,14 @@
       askLabel: "Your question", send: "Send",
       note: "This is an assistant, not Christian. The real conversation happens with him.",
       imprint: "Imprint", privacy: "Privacy", close: "Close", testimonials: "Selected testimonials",
-      v1: "Over time, Christian, you haven\u2019t just taught me strategy and execution \u2014 you\u2019ve challenged me to question my assumptions and see the landscape from entirely new perspectives. Thank you for always listening closely, giving honest feedback, and investing in my mindset and professional growth. You didn\u2019t just help me navigate complex problems; you showed me that my highest potential was always just the next milestone.",
+      v1: "Christian has challenged me hard to question my assumptions and made me see the world from entirely new perspectives. He listens closely, then gives honest and direct feedback. Game-changing.",
       v1c: "Alen (42), Start-up Founder, Balkans",
       v2: "Christian has uniquely helped me gain clarity and accountability about what I should focus on \u2014 and what not.",
       v2c: "Christoph (50), CEO in the Trading Industry, Germany",
       v3: "Christian challenges me to question my assumptions and think through problems from different perspectives. He listens carefully, provides thoughtful guidance and honest feedback, and has made a meaningful impact on my professional development. I highly recommend him as a coach.",
       v3c: "Jana (37), Head of Operations, Scale-up Tech Company, Switzerland",
+      v4: "Christian\u2019s coaching is inspiring: it helped me reconnect with what truly matters and move forward with greater clarity and confidence.",
+      v4c: "Helen, Executive at Salesforce, EMEA Region",
       intro: "I'm Christian's assistant — not Christian. Ask me how he works, who he works with, or what happens next. The real conversation happens with him.",
       prompts: ["What topics does Christian address?", "What is it like to work with him?", "Why work with Christian?", "Is this for me?", "What is the 30-minute call for?", "What does it cost?", "Does Christian use AI?"],
       more: "Would you like to know more?",
@@ -436,12 +456,14 @@
       askLabel: "Deine Frage", send: "Senden",
       note: "Das ist ein Assistent, nicht Christian. Das echte Gespräch findet mit ihm statt.",
       imprint: "Impressum", privacy: "Datenschutz", close: "Schliessen", testimonials: "Ausgew\u00e4hlte Stimmen",
-      v1: "Mit der Zeit hast Du mir, Christian, nicht nur Strategie und Umsetzung beigebracht \u2013 Du hast mich herausgefordert, meine Annahmen zu hinterfragen und das Ganze aus v\u00f6llig neuen Perspektiven zu sehen. Danke, dass Du immer genau zuh\u00f6rst, ehrlich Feedback gibst und in meine Haltung und meine berufliche Entwicklung investierst. Du hast mir nicht nur geholfen, komplexe Probleme zu bew\u00e4ltigen; Du hast mir gezeigt, dass mein gr\u00f6sstes Potenzial immer nur einen Meilenstein entfernt lag.",
+      v1: "Christian hat mich hart herausgefordert, meine Annahmen zu hinterfragen, und mich die Welt aus v\u00f6llig neuen Perspektiven sehen lassen. Er h\u00f6rt genau zu und gibt dann ehrliches, direktes Feedback. Ein Gamechanger.",
       v1c: "Alen (42), Start-up-Gr\u00fcnder, Balkan",
       v2: "Christian hat mir auf einzigartige Weise geholfen, Klarheit und Verbindlichkeit dar\u00fcber zu gewinnen, worauf ich mich konzentrieren sollte \u2013 und worauf nicht.",
       v2c: "Christoph (50), CEO in der Rohstoffindustrie, Deutschland",
       v3: "Christian fordert mich heraus, meine Annahmen zu hinterfragen und Probleme aus verschiedenen Perspektiven zu durchdenken. Er h\u00f6rt aufmerksam zu, gibt durchdachte Impulse und ehrliches Feedback und hat meine berufliche Entwicklung sp\u00fcrbar gepr\u00e4gt. Ich kann ihn als Coach sehr empfehlen.",
       v3c: "Jana (37), Leiterin Operations, Tech-Scale-up, Schweiz",
+      v4: "Christians Coaching ist inspirierend: Es hat mir geholfen, wieder mit dem in Kontakt zu kommen, was wirklich z\u00e4hlt, und mit mehr Klarheit und Zuversicht voranzugehen.",
+      v4c: "Helen, Executive bei Salesforce, Region EMEA",
       intro: "Ich bin Christians Assistent – nicht Christian. Frag mich, wie er arbeitet, mit wem, und wie es weitergeht. Das echte Gespräch findet mit ihm statt.",
       prompts: ["Welche Themen bearbeitet Christian?", "Wie ist es, mit ihm zu arbeiten?", "Warum mit Christian arbeiten?", "Ist das etwas für mich?", "Wofür ist das 30-Minuten-Gespräch?", "Was kostet das?", "Nutzt Christian KI?"],
       more: "Möchtest Du mehr wissen?",
@@ -463,12 +485,14 @@
       askLabel: "Votre question", send: "Envoyer",
       note: "Ceci est un assistant, pas Christian. La vraie conversation a lieu avec lui.",
       imprint: "Mentions l\u00e9gales", privacy: "Confidentialit\u00e9", close: "Fermer", testimonials: "T\u00e9moignages choisis",
-      v1: "Avec le temps, Christian, vous ne m\u2019avez pas seulement appris la strat\u00e9gie et l\u2019ex\u00e9cution \u2014 vous m\u2019avez pouss\u00e9 \u00e0 remettre en question mes certitudes et \u00e0 voir le paysage sous des angles enti\u00e8rement nouveaux. Merci d\u2019avoir toujours \u00e9cout\u00e9 attentivement, donn\u00e9 un retour honn\u00eate et investi dans mon \u00e9tat d\u2019esprit et ma progression professionnelle. Vous ne m\u2019avez pas seulement aid\u00e9 \u00e0 traverser des probl\u00e8mes complexes ; vous m\u2019avez montr\u00e9 que mon plein potentiel \u00e9tait toujours \u00e0 port\u00e9e de la prochaine \u00e9tape.",
+      v1: "Christian m\u2019a pouss\u00e9 sans m\u00e9nagement \u00e0 remettre en question mes certitudes et m\u2019a fait voir le monde sous des angles enti\u00e8rement nouveaux. Il \u00e9coute attentivement, puis donne un retour honn\u00eate et direct. \u00c7a change tout.",
       v1c: "Alen (42), fondateur de start-up, Balkans",
       v2: "Christian m\u2019a aid\u00e9, d\u2019une mani\u00e8re unique, \u00e0 y voir clair et \u00e0 m\u2019engager sur ce qui m\u00e9rite mon attention \u2014 et sur ce qui ne la m\u00e9rite pas.",
       v2c: "Christoph (50), CEO dans l\u2019industrie des mati\u00e8res premi\u00e8res, Allemagne",
       v3: "Christian me pousse \u00e0 remettre en question mes certitudes et \u00e0 aborder les probl\u00e8mes sous diff\u00e9rents angles. Il \u00e9coute attentivement, offre des conseils r\u00e9fl\u00e9chis et un retour honn\u00eate, et a eu un v\u00e9ritable impact sur mon d\u00e9veloppement professionnel. Je le recommande vivement comme coach.",
       v3c: "Jana (37), directrice des op\u00e9rations, scale-up tech, Suisse",
+      v4: "Le coaching de Christian est inspirant : il m\u2019a aid\u00e9e \u00e0 me reconnecter \u00e0 ce qui compte vraiment et \u00e0 avancer avec plus de clart\u00e9 et de confiance.",
+      v4c: "Helen, executive chez Salesforce, r\u00e9gion EMEA",
       intro: "Je suis l'assistant de Christian – pas Christian. Demandez-moi comment il travaille, avec qui, et ce qui se passe ensuite. La vraie conversation a lieu avec lui.",
       prompts: ["Quels sujets Christian aborde-t-il ?", "Comment est-ce de travailler avec lui ?", "Pourquoi travailler avec Christian ?", "Est-ce que c'est pour moi ?", "À quoi sert le call de 30 minutes ?", "Combien ça coûte ?", "Christian utilise-t-il l'IA ?"],
       more: "Souhaitez-vous en savoir plus ?",
@@ -752,6 +776,67 @@
   $("#legalClose").addEventListener("click", function () { legal.hidden = true; });
 
   applyLang(pickLang());
+
+  // Testimonial carousel: one quote at a time, cross-faded. Auto-advance pauses on hover, on focus
+  // and when the tab is hidden, and is off entirely for visitors who prefer reduced motion.
+  (function quoteCarousel() {
+    var wrap = $("#quotes");
+    var dotBox = $("#quoteDots");
+    if (!wrap || !dotBox) return;
+    var figs = [].slice.call(wrap.querySelectorAll("figure"));
+    if (figs.length < 2) { dotBox.hidden = true; return; }
+
+    var calm = window.matchMedia ? window.matchMedia("(prefers-reduced-motion: reduce)") : null;
+    var DELAY = 7000;
+    var at = 0, timer = null, held = false;
+
+    var dots = figs.map(function (f, i) {
+      var b = document.createElement("button");
+      b.type = "button";
+      b.setAttribute("aria-label", String(i + 1));
+      b.addEventListener("click", function () { show(i); restart(); });
+      dotBox.appendChild(b);
+      return b;
+    });
+
+    function show(i) {
+      at = (i + figs.length) % figs.length;
+      figs.forEach(function (f, n) { f.classList.toggle("is-on", n === at); });
+      dots.forEach(function (d, n) {
+        if (n === at) d.setAttribute("aria-current", "true"); else d.removeAttribute("aria-current");
+      });
+      size();
+    }
+    function tick() { show(at + 1); }
+    function stop() { if (timer) { clearInterval(timer); timer = null; } }
+    function start() {
+      stop();
+      if (held || document.hidden) return;
+      if (calm && calm.matches) return;
+      timer = setInterval(tick, DELAY);
+    }
+    function restart() { start(); }
+    function hold(v) { held = v; if (v) stop(); else start(); }
+
+    // The quotes are stacked, so the box carries the height of the one on show, and grows or shrinks
+    // with it. Re-measured on every change, because translations are not the same length.
+    function size() { wrap.style.minHeight = figs[at].offsetHeight + "px"; }
+
+    wrap.addEventListener("pointerenter", function () { hold(true); });
+    wrap.addEventListener("pointerleave", function () { hold(false); });
+    wrap.addEventListener("focusin", function () { hold(true); });
+    wrap.addEventListener("focusout", function () { hold(false); });
+    dotBox.addEventListener("focusin", function () { hold(true); });
+    dotBox.addEventListener("focusout", function () { hold(false); });
+    document.addEventListener("visibilitychange", function () { if (document.hidden) stop(); else start(); });
+    window.addEventListener("resize", size);
+    [].forEach.call(document.querySelectorAll(".langs button"), function (b) {
+      b.addEventListener("click", function () { setTimeout(size, 0); });
+    });
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(size);
+
+    show(0); size(); start();
+  })();
 
   // Anonymous page-view count: the page language only (the server adds the hour). Skipped in the
   // preview, and in any browser where the site was opened once with ?me=1 (?me=0 switches it back on).
